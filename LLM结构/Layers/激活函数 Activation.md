@@ -36,7 +36,7 @@ ReLU的优点很明显：
 ## SiLU/Swish
 SiLU（Sigmoid Linear Unit）也被称为 Swish，定义为：
 
-SiLU(x)=x⋅σ(x),σ(x)=sigmoid(x)
+SiLU(x)=x⋅σ(x), σ(x)=sigmoid(x)
 
 **表征为：输入x自己控制自己通过的比例**，让激活函数拥有自适应性
 类比为 内容质量*声音大小
