@@ -1,1 +1,1 @@
-![[Qwen3Model_Structure]]
+![[Qwen3Model_Structure.excalidraw]]

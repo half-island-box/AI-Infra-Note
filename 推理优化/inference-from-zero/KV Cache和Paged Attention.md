@@ -6,7 +6,7 @@
 
 
 ## KV Cache的设计
-![[KV Cache设计|1000]]
+![[KV Cache设计.excalidraw|1000]]
 
 ![[KV Cache结构 | 1000]]
 ### 结构设计

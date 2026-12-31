@@ -8,7 +8,7 @@
 	cache manager对每个req，根据本轮要新计算的token数，分配物理page
 	engine做核心的model forward，并调用具体的注意力后端读写kv cache
 
-![[调度器循环处理|1000]]
+![[调度器循环处理.excalidraw|1000]]
 
 
 ### prefill/decode Manager：一个batch的产生
@@ -25,7 +25,7 @@ prefillManager维护一个FCFS的pending 队列，
 	给pending分配页表，并记录token_id的映射
 	放进本次的bench中
 
-![[schedule_next_batch|1000]]
+![[schedule_next_batch.excalidraw|1000]]
 
 ##### chunked prefill
 目前触发的条件在于：
