@@ -8,3 +8,10 @@ configuration:
     - templates
     - .obsidian
     - "未命名*.md"
+plugins:
+  - source: "@quartz-community/obsidian-plugin-excalidraw"
+    enabled: true
+    options:
+      enableInteraction: true
+      darkMode: auto
+      exportPadding: 20
