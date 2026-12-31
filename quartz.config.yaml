@@ -1,0 +1,10 @@
+extends: default
+configuration:
+  pageTitle: AI Infra Note
+  locale: zh-CN
+  baseUrl: half-island-box.github.io/AI-Infra-Note
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - "未命名*.md"

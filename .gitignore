@@ -21,6 +21,13 @@
 # 保留本文件自身
 !.gitignore
 
+# GitHub Actions 工作流与 Quartz 配置
+!.github/
+!.github/workflows/
+!.github/workflows/*.yml
+!quartz.config.yaml
+!quartz.lock.json
+
 # =====================================================
 # 以下规则写在放行规则之后，优先级更高，用于显式排除
 # （父目录被排除后，其中的 .md 也不会再被放行）
