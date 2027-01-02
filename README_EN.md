@@ -14,6 +14,7 @@ This is my personal note repository for learning AI Infra (AI Infrastructure), m
 This site is a collection of my personal notes compiled while learning AI Infra from various online resources. There is no mandatory paywall or fee. If any referenced material raises copyright or attribution concerns, please feel free to reach out.
 
 Contact: https://half-island-box.github.io/
+Original Repo:  https://github.com/half-island-box/AI-Infra-Note.git
 
 ## Structure & Learning Plan
 
@@ -25,7 +26,7 @@ Contact: https://half-island-box.github.io/
 - **Excalidraw/**: Hand-drawn diagrams of model architectures and inference pipelines.
 - **集群通信/**: Modern multi-GPU cluster communication, from MPI to NCCL.
 
-## Buy Me a Coffee
+## Buy Me a Cup of Coffee
 
 Maintaining these notes takes time—if you find them helpful, any support is greatly appreciated:
 

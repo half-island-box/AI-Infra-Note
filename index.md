@@ -16,6 +16,7 @@ description: 新手向的关于训推、RL Infra的学习笔记
 同时引用的网络资源如有任何侵权打扰，随时联系我～
 
 个人联系方式在：https://half-island-box.github.io/
+笔记仓库在： https://github.com/half-island-box/AI-Infra-Note.git
 
 
 ## 目录结构和学习计划
@@ -29,7 +30,7 @@ description: 新手向的关于训推、RL Infra的学习笔记
 - 集群通信：从MPI到NCCL的现代多卡通信
 
 
-## buy me a coffee
+## buy me a cup of coffee
 创作不易，路过的客官看过来～，不胜感激您的支持：
 	纯自愿一次性支持，选择 1 个月即可
 ![[afdian-[未认证]我是会比较.jpeg]]
